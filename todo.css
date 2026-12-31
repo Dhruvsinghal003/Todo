@@ -51,6 +51,7 @@ button{
     color: white;
     font-weight: 600;
     cursor: pointer;
+    transition: background-color 0.3s ease;
 }
 button:hover {
     background-color: #edb80d;
@@ -60,6 +61,10 @@ button:hover {
     justify-content: center;
     gap: 10px;
     margin-bottom: 15px;
+}
+.filter button.active {
+    background-color: #237a35;
+    color: white;
 }
 
 ul li{
